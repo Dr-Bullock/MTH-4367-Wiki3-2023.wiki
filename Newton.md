@@ -10,5 +10,8 @@ He then does an operation on each term that is much similar to how we would calc
 In the example Newton's answer is 3ẋx<sup>2</sup> - 2axẋ + aẋy. The only real difference between the modern solution and his is the inclusion of ẋ, which seemingly just denoted that it's a derivative.
 
 # Philosophiæ Naturalis Principia Mathematica
+still in progress
 
-# Works Cited still in progress
+
+# Works Cited 
+still in progress
