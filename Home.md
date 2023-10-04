@@ -1,1 +1,3 @@
-Welcome
+Welcome to Group-WikiProject-3!
+
+Our collaborated project is about one of the most popular debates in mathematical history. It is about the controversy of Newton and Leibniz! Both had really smart and unique minds that collaborated a lot in mathematics. You will learn each indivuduals collaboration in calculus and the overall dabate of who invented calculus, Newton or Leibniz? We also have rich information of the 
