@@ -34,4 +34,4 @@ https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
 
 https://www.newtonproject.ox.ac.uk/his-personal-life
 
-https://www.newtonproject.ox.ac.uk/his-personal-life
+https://www.newtonproject.ox.ac.uk/view/texts/normalized/ALCH00069#p002
