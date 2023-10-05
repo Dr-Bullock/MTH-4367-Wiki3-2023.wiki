@@ -5,7 +5,9 @@ The [Royal Society](https://royalsociety.org/about-us/history/) is an organizati
 
 **Newton's involvement in the Royal Society**
 
-Newton served as president of the Royal Society from 1703 to 1727. 
+Newton served as president of the Royal Society from 1703 to 1727. The Royal Society published Newton's Principa Mathematica, which laid out in mathematical terms the principles of time, force, and motion that have influenced the development of modern physical science. 
+![Screen Shot 2023-10-05 at 5 22 23 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/263031d9-c712-41a6-a53a-49d7fab7d070)
+
 
 **Leibniz's involvement in the Royal Society**
 
