@@ -8,7 +8,8 @@ Newton's claim of him being the sole creator of Calculus and not Leibniz is his 
 Of course, there is the feud he has with Leibniz in which Newton simply cannot conclude that someone else has created calculus, he does have a history of other incidents. 
 Newton was hit hard at a young age with bad news, before he was even born his father died. Three years after Newton was born his mother remarried and moved in with Barnabas Smith, and for some reason she put Newton is the care of her parents (his grandparents). Then seven years after that, Barnabas Smith passed away and Newton's mother came back with three extra kids.
 
-In 1662 Newton wrote in a notebook containing all of the sins he had done (at least the ones he remembers)
+In 1662 Newton wrote in a notebook containing all of the sins he had done (at least the ones he remembers). Here is a short list of some noteworthy things he wrote:
+* Punching my sister
 
 In the middle of 1693, he had slept for a whole five days, and when he woke up, instead of thinking he should see a doctor like a normal person, he claimed that his good pals Locke and Pepys were conspiring against him. 
 
