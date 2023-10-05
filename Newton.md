@@ -40,8 +40,8 @@ proving the inverse square law of gravitation, estimating the mass of of several
 # Works Cited 
 Encyclopædia Britannica, inc. (n.d.). The mathematical principles of natural philosophy. Encyclopædia Britannica. https://www.britannica.com/topic/The-Mathematical-Principles-of-Natural-Philosophy
 
+Fitzwilliam Notebook. Fitzwilliam Notebook (Normalized). (n.d.). https://www.newtonproject.ox.ac.uk/view/texts/normalized/ALCH00069#p002 
+
+Isaac Newton’s personal life. (n.d.). https://www.newtonproject.ox.ac.uk/his-personal-life
+
 Newton, I. (1736). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
-
-https://www.newtonproject.ox.ac.uk/his-personal-life
-
-https://www.newtonproject.ox.ac.uk/view/texts/normalized/ALCH00069#p002
