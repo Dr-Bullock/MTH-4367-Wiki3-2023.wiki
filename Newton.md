@@ -7,7 +7,7 @@ Newton was hit hard at a young age with bad news, before he was even born his fa
 
 According to Professor Rob Iliffe on [The Newton Project](https://www.newtonproject.ox.ac.uk/his-personal-life) by the University of Oxford "Especially in the earlier part of his life, Newton was a deeply introverted character and fiercely protective of his privacy ... Even in his maturity, having become rich, famous, laden with honours and internationally acclaimed as one of the world’s foremost thinkers, he remained deeply insecure, given to fits of depression and outbursts of violent temper, and implacable in pursuit of anyone by whom he felt threatened."
 
-In 1662 Newton wrote in a notebook containing all of the sins he had done (at least the ones he remembers). Here is a short list of some noteworthy things he wrote:
+In 1662 Newton wrote in a [notebook](https://www.newtonproject.ox.ac.uk/view/texts/normalized/ALCH00069#p002) containing all of the sins he had done (at least the ones he remembers). Here is a short list of some noteworthy things he wrote:
 * Eating an apple at Thy house
 * Making pies on Sunday night
 * Carelessly hearing and committing many sermons
