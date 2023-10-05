@@ -4,6 +4,9 @@ Newton's claim of him being the sole creator of Calculus and not Leibniz is his 
 
 Add stuff relavant to Newton's life
 
+# Newton's Personal Life
+he had none
+
 # Method of Fluxions
 ![image](https://github.com/AndrewGibson01/EvoMathProjectGroup3/assets/85027681/e52e0491-4b92-4a27-86f2-b91180d7702c)
 
@@ -21,3 +24,7 @@ proving the inverse square law of gravitation, estimating the mass of of several
 
 # Works Cited 
 https://www.britannica.com/topic/The-Mathematical-Principles-of-Natural-Philosophy
+
+https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
+
+https://www.newtonproject.ox.ac.uk/his-personal-life
