@@ -18,4 +18,4 @@ still in progress
 
 
 # Works Cited 
-still in progress
+https://www.britannica.com/topic/The-Mathematical-Principles-of-Natural-Philosophy
