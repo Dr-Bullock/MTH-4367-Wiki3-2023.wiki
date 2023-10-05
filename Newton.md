@@ -5,7 +5,7 @@ Newton's claim of him being the sole creator of Calculus and not Leibniz is his 
 # Newton's Personal Life
 Newton was hit hard at a young age with bad news, before he was even born his father died. Three years after Newton was born his mother remarried and moved in with Barnabas Smith, and for some reason she put Newton is the care of her parents (his grandparents). Then seven years after that, Barnabas Smith passed away and Newton's mother came back with three extra kids.
 
-According to Professor Rob Iliffe on  by the University of Oxford "Especially in the earlier part of his life, Newton was a deeply introverted character and fiercely protective of his privacy ... Even in his maturity, having become rich, famous, laden with honours and internationally acclaimed as one of the world’s foremost thinkers, he remained deeply insecure, given to fits of depression and outbursts of violent temper, and implacable in pursuit of anyone by whom he felt threatened."
+According to Professor Rob Iliffe on [The Newton Project](https://www.newtonproject.ox.ac.uk/his-personal-life) by the University of Oxford "Especially in the earlier part of his life, Newton was a deeply introverted character and fiercely protective of his privacy ... Even in his maturity, having become rich, famous, laden with honours and internationally acclaimed as one of the world’s foremost thinkers, he remained deeply insecure, given to fits of depression and outbursts of violent temper, and implacable in pursuit of anyone by whom he felt threatened."
 
 In 1662 Newton wrote in a notebook containing all of the sins he had done (at least the ones he remembers). Here is a short list of some noteworthy things he wrote:
 * Eating an apple at Thy house
