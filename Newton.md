@@ -9,7 +9,17 @@ Of course, there is the feud he has with Leibniz in which Newton simply cannot c
 Newton was hit hard at a young age with bad news, before he was even born his father died. Three years after Newton was born his mother remarried and moved in with Barnabas Smith, and for some reason she put Newton is the care of her parents (his grandparents). Then seven years after that, Barnabas Smith passed away and Newton's mother came back with three extra kids.
 
 In 1662 Newton wrote in a notebook containing all of the sins he had done (at least the ones he remembers). Here is a short list of some noteworthy things he wrote:
+* Eating an apple at Thy house
+* Making pies on Sunday night
+* Carelessly hearing and committing many sermons
+* Threatning my father and mother Smith to burne them and the house over them
+* Wishing death and hoping it to some
+* Striking many
+* Having uncleane thoughts words and actions and dreamese
 * Punching my sister
+* Robbing my mothers box of plums and sugar
+* Calling Dorothy Rose a jade
+* Glutony (mentioned many times)
 
 In the middle of 1693, he had slept for a whole five days, and when he woke up, instead of thinking he should see a doctor like a normal person, he claimed that his good pals Locke and Pepys were conspiring against him. 
 
