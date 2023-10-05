@@ -4,6 +4,7 @@ The [Royal Society](https://royalsociety.org/about-us/history/) is an organizati
 ![Screen Shot 2023-09-30 at 8 23 49 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/7717c76b-af87-4095-9e12-31dcd97e5108)
 
 **Newton's involvement in the Royal Society**
+Newton served as president of the Royal Society from 1703 to 1727. 
 
 **Leibniz's involvement in the Royal Society**
 
