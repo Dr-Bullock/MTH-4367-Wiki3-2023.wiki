@@ -47,3 +47,5 @@ Isaac Newton’s personal life. (n.d.). https://www.newtonproject.ox.ac.uk/his-p
 Newton, I. (1736). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
 
 Reading the Principia: The Debate on Newton's Mathematical Methods for Natural Philosophy from 1687 to 1736, J. M. Steele, University of Toronto (1999). https://web.archive.org/web/20100401071521/http://www.cap.ca/brms/Reviews/Reading-Steele.html
+
+YouTube. (2010, May 20). The calculus controversy. YouTube. https://www.youtube.com/watch?v=axZTv5YJssA&amp;t=469s 
