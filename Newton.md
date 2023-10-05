@@ -14,7 +14,9 @@ He then does an operation on each term that is much similar to how we would calc
 In the example Newton's answer is 3ẋx<sup>2</sup> - 2axẋ + aẋy. The only real difference between the modern solution and his is the inclusion of ẋ, which seemingly just denoted that it's a derivative.
 
 # Philosophiæ Naturalis Principia Mathematica
-still in progress
+Published on July 5th, 1687, this book largely features Newton's laws of motion of large objects, such as planets. Newton goes into topics such as the 
+proving the inverse square law of gravitation, estimating the mass of of several planets and the Sun. And even shows why the moon's movement is very irregular.
+
 
 
 # Works Cited 
