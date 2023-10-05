@@ -2,3 +2,12 @@
 
 The [Royal Society](https://royalsociety.org/about-us/history/) is an organization of many of the world's most famous scientists. They were founded at Gresham College in London on November 28, 1660. This society was made to bring together the minds of many different scientists to expand the ideas of science. This group wanted to recognize, promote, and support the development and use of science. They focused on advancing human knowledge and a scientific understanding of nature. The motto for this group is [Nulls in verba](https://nav.al/nullius), which means "take nobody's word for it". They believed that they should resist the domination of authority and figure things out on their own using appeals and facts. They have played a huge part in some of the most crucial and scientific discoveries in scientific history. Today, this group is the world's oldest national scientific academy.
 ![Screen Shot 2023-09-30 at 8 23 49 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/7717c76b-af87-4095-9e12-31dcd97e5108)
+
+**Newton's involvement in the Royal Society**
+
+**Leibniz's involvement in the Royal Society**
+
+**The controversy**
+
+During the controversy between Newton and Leibniz, the Royal Society sided with Newton. Leibnis made an appeal to the Royal Society for a fair hearing over the controversy surrounding the invention of differential calculus. During this time, Newton was the president of society, so the hearing was very biased. Newton formed a committee of supporters from the society to review and hear the case. These supporters sided with Newton and accused Leibniz of plagiarism. After the case was settled, the Royal Society wrote a report to settle the matter between the two. The report said that Newton's work on calculus was done before Leibniz, and it should be recognized as the original discovery. Leibniz responded to this report by saying that Newton and his followers stole his own calculations and made errors in their application.
+![Screen Shot 2023-10-05 at 12 12 48 AM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/37391837-390e-40f1-a3e2-e08d2982ed34)
