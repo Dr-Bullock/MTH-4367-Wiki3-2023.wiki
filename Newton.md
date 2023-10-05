@@ -35,7 +35,7 @@ In the example Newton's answer is 3ẋx<sup>2</sup> - 2axẋ + aẋy. The only r
 Published on July 5th, 1687, this book largely features Newton's laws of motion of large objects, such as planets. Newton goes into topics such as the 
 proving the inverse square law of gravitation, estimating the mass of of several planets and the Sun. And even shows why the moon's movement is very irregular.
 
-
+According to J.M. Steele from the University of Toronto "Isaac Newton’s Principia is justly regarded as one most important works in the history of science. Its central role in presenting Newton’s theory of gravitation and applying that theory to the orbits of the moon and planets is well known to almost all of today’s science students. However, the mathematical presentation of these theories in the Principia would no doubt baffle most undergraduates. Instead of using the newly discovered calculus, Newton largely relied on a geometrical presentation of his theories, a choice which came back to haunt him when he later tried to prove that he had developed the calculus before Leibniz."
 
 # Works Cited 
 Encyclopædia Britannica, inc. (n.d.). The mathematical principles of natural philosophy. Encyclopædia Britannica. https://www.britannica.com/topic/The-Mathematical-Principles-of-Natural-Philosophy
@@ -45,3 +45,5 @@ Fitzwilliam Notebook. Fitzwilliam Notebook (Normalized). (n.d.). https://www.new
 Isaac Newton’s personal life. (n.d.). https://www.newtonproject.ox.ac.uk/his-personal-life
 
 Newton, I. (1736). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
+
+Reading the Principia: The Debate on Newton's Mathematical Methods for Natural Philosophy from 1687 to 1736, J. M. Steele, University of Toronto (1999). https://web.archive.org/web/20100401071521/http://www.cap.ca/brms/Reviews/Reading-Steele.html
