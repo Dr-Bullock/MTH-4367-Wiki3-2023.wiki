@@ -32,7 +32,7 @@ He then does an operation on each term that is much similar to how we would calc
 In the example Newton's answer is 3ẋx<sup>2</sup> - 2axẋ + aẋy. The only real difference between the modern solution and his is the inclusion of ẋ, which seemingly just denoted that it's a derivative.
 
 # Philosophiæ Naturalis Principia Mathematica
-Published on July 5th, 1687, this book largely features Newton's laws of motion of large objects, such as planets. Newton goes into topics such as the 
+Published on July 5th, 1687, the [Philosophiæ Naturalis Principia Mathematica](https://www.britannica.com/topic/The-Mathematical-Principles-of-Natural-Philosophy) largely features Newton's laws of motion of large objects, such as planets. Newton goes into topics such as the 
 proving the inverse square law of gravitation, estimating the mass of of several planets and the Sun. And even shows why the moon's movement is very irregular.
 
 According to J.M. Steele from the University of Toronto "Isaac Newton’s Principia is justly regarded as one most important works in the history of science. Its central role in presenting Newton’s theory of gravitation and applying that theory to the orbits of the moon and planets is well known to almost all of today’s science students. However, the mathematical presentation of these theories in the Principia would no doubt baffle most undergraduates. Instead of using the newly discovered calculus, Newton largely relied on a geometrical presentation of his theories, a choice which came back to haunt him when he later tried to prove that he had developed the calculus before Leibniz."
