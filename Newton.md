@@ -19,6 +19,7 @@ In 1662 Newton wrote in a [notebook](https://www.newtonproject.ox.ac.uk/view/tex
 * Robbing my mothers box of plums and sugar
 * Calling Dorothy Rose a jade
 * Glutony (mentioned many times)
+
 (still think Newton is a great guy?)
 
 In the middle of 1693, he had slept for a whole five days, and when he woke up, instead of thinking he should see a doctor like a normal person, he claimed that his good pals Locke and Pepys were conspiring against him. 
