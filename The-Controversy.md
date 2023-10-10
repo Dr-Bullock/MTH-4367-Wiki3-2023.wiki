@@ -8,11 +8,16 @@ The 17th century had a strong attitude towards plagiarism, and perhaps that was 
 
 ***
 # A Short Timeline
-in progress
+The first published work on calculus was by Leibniz, in 1684, "_Nova Methodus pro Maximis et Minimus_". It is said that Leibniz invented calculus somewhere in the middle of the 1670s and conceived the ideas in about 1674. However, while Newton had no published work, there was a mass number of surviving papers that proved that Newton was the first one to arrive at calculus. Newton wrote three important papers in 1669, 1671, and 1676 that he never published. But he did circulate those papers to friends and colleagues. The paper written in 1669, his first independent treatise, was published in 1711. The paper written in 1671 was published in 1736, nine years after his death. The paper written in 1676 was published in 1704. 
+
+Now the question is, is Leibniz guilty of plagiarism? 
+
 
 # The Debate
 
 ***
 ## Works Cited
 * Sastry, S. S. (n.d.). The newton-leibniz controversy over the invention of the calculus. https://pages.cs.wisc.edu/~sastry/hs323/calculus.pdf 
-* Hall, A. R.(1980). Philosophers at War: The Quarrel between Newton and Leibniz. Cambridge University Press. p. 356. [ISBN][0-521-22732-1]
+* Hall, A. R.(1980). Philosophers at War: The Quarrel between Newton and Leibniz p. 356. [ISBN][0-521-22732-1]
+* Kandaswamy, A. (n.d.). The Newton/Leibniz Conflict in Context. Mathematics Department - Welcome. https://sites.math.rutgers.edu/~cherlin/History/Papers2002/newton.html 
+* Starbird, M. (2020, June 24). Who invented calculus: Newton or Leibniz?. Wondrium Daily. https://www.wondriumdaily.com/invented-calculus-newton-leibniz/ 
