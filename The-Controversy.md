@@ -15,3 +15,4 @@ in progress
 ***
 ## Works Cited
 Sastry, S. S. (n.d.). The newton-leibniz controversy over the invention of the calculus. https://pages.cs.wisc.edu/~sastry/hs323/calculus.pdf 
+Hall, A. R.(1980). Philosophers at War: The Quarrel between Newton and Leibniz. Cambridge University Press. p. 356. [ISBN][0-521-22732-1]
