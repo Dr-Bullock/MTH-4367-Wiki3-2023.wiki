@@ -7,8 +7,10 @@ The 17th century had a strong attitude towards plagiarism, and perhaps that was 
 ![image](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145817956/bc8e9a93-001b-47c5-88e9-30376ede67d4)
 
 ***
-# The Debate
+# A Short Timeline
 in progress
+
+# The Debate
 
 ***
 ## Works Cited
