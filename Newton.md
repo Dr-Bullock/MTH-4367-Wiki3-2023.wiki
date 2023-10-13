@@ -1,5 +1,5 @@
 <img src="https://github.com/AndrewGibson01/EvoMathProjectGroup3/assets/85027681/6d54a8b2-76d8-477d-ae29-20fc683497a6" width="480">
-<p style="font-size: 6px;">
+<p style="font-size: 3px;">
 YouTube. (2010, May 20). The calculus controversy. YouTube. https://www.youtube.com/watch?v=axZTv5YJssA&amp;t=469s
 </p>
 Put in APA citations in mid part, add substance after a quote.
