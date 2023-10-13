@@ -12,7 +12,7 @@ The loss of a parent is a kind of trauma that would be hard for anybody, especia
 
 
 
-In 1662 Newton wrote in a [notebook](https://www.newtonproject.ox.ac.uk/view/texts/normalized/ALCH00069#p002) containing all of the sins he had done (at least the ones he remembers). Here is a short list of some noteworthy things he wrote:
+Isaac Newton (1662) wrote in a [notebook](https://www.newtonproject.ox.ac.uk/view/texts/normalized/ALCH00069#p002) containing all of the sins he had done (at least the ones he remembers). Here is a short list of some noteworthy things he wrote:
 * Eating an apple at Thy house
 * Making pies on Sunday night
 * Carelessly hearing and committing many sermons
