@@ -5,7 +5,7 @@ Put in APA citations in mid part, add substance after a quote.
 Newton's claim of him being the sole creator of Calculus and not Leibniz is his offprint [Method of Fluxions](https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en). This piece is seemingly the first evidence of derivates written in 1666. Although it was never released to the public until it was included in Newton's book [Philosophiæ Naturalis Principia Mathematica](https://assets.cambridge.org/97811070/20658/frontmatter/9781107020658_frontmatter.pdf) which was published in 1736.
 
 # Newton's Personal Life
-With this controversy, it should also be known that Newton has a history of violence, and that Leibniz was not his first victim. We can even trace the beginnings of his ruthless behavior to when he was born. According to Professor Rob Iliffe on [The Newton Project](https://www.newtonproject.ox.ac.uk/his-personal-life) by the University of Oxford "His father died before he was born. When he was barely three years old, his mother remarried and moved into the home of her new husband Barnabas Smith, leaving the infant Isaac in the care of her own parents until Smith’s death some seven years later, when she came back, bringing with her two daughters and a son from her second marriage."
+With this controversy, it should also be known that Newton has a history of violence, and that Leibniz was not his first victim. We can even trace the beginnings of his ruthless behavior to when he was born. According to Professor Rob Iliffe (2023) on [The Newton Project](https://www.newtonproject.ox.ac.uk/his-personal-life) by the University of Oxford "His father died before he was born. When he was barely three years old, his mother remarried and moved into the home of her new husband Barnabas Smith, leaving the infant Isaac in the care of her own parents until Smith’s death some seven years later, when she came back, bringing with her two daughters and a son from her second marriage."
 
 
 Newton was hit hard at a young age with bad news, before he was even born his father died. Three years after Newton was born his mother remarried and moved in with Barnabas Smith, and for some reason she put Newton is the care of her parents (his grandparents). Then seven years after that, Barnabas Smith passed away and Newton's mother came back with three extra kids.
@@ -49,7 +49,7 @@ Encyclopædia Britannica, inc. (n.d.). The mathematical principles of natural ph
 
 Fitzwilliam Notebook. Fitzwilliam Notebook (Normalized). (n.d.). https://www.newtonproject.ox.ac.uk/view/texts/normalized/ALCH00069#p002 
 
-Isaac Newton’s personal life. (n.d.). https://www.newtonproject.ox.ac.uk/his-personal-life
+Isaac Newton’s personal life. (2023). https://www.newtonproject.ox.ac.uk/his-personal-life
 
 Newton, I. (1736). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
 
