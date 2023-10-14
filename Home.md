@@ -4,7 +4,7 @@ Our collaborated project is about one of the most popular debates in mathematica
 
 # [Leibniz](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/wiki/Leibniz)
 
--Created by:
+-Created by: Kristin Ogden
 
 # [Newton](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/wiki/Newton)
 
@@ -14,6 +14,8 @@ Our collaborated project is about one of the most popular debates in mathematica
 
 -Created by: Laura Garcia
 
-# 
+# [The Royal Society](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/wiki/The-Royal-Society)
+
+-Created by: Morgan Hall
 
 
