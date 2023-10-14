@@ -10,6 +10,10 @@ Our collaborated project is about one of the most popular debates in mathematica
 
 -Created by: Andrew Gibson
 
+# [The Controversy](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/wiki/The-Controversy)
+
+-Created by: Laura Garcia
+
 # 
 
 
