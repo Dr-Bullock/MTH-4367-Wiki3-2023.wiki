@@ -30,8 +30,7 @@ In the middle of 1693, he had slept for a whole five days, and when he woke up, 
 
 # Method of Fluxions
 ![image](https://github.com/AndrewGibson01/EvoMathProjectGroup3/assets/85027681/e52e0491-4b92-4a27-86f2-b91180d7702c)
-
-Newton, I. (1736). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
+Newton, I. (1736, p. 16). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
 
 The above image is example taken from Newton's Method of Fluxions. The example he gives is a simple polynomial equation: 
 x<sup>3</sup> - ax<sup>2</sup> + axy - y<sup>3</sup>
@@ -52,7 +51,7 @@ Fitzwilliam Notebook. Fitzwilliam Notebook (Normalized). (n.d.). https://www.new
 
 Isaac Newton’s personal life. (2023). https://www.newtonproject.ox.ac.uk/his-personal-life
 
-Newton, I. (1736). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
+Newton, I. (1736, p. 16). The method of Fluxions. https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en
 
 Reading the Principia: The Debate on Newton's Mathematical Methods for Natural Philosophy from 1687 to 1736, J. M. Steele, University of Toronto (1999). https://web.archive.org/web/20100401071521/http://www.cap.ca/brms/Reviews/Reading-Steele.html
 
