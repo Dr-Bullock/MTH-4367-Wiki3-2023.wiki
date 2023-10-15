@@ -20,3 +20,8 @@ Leibniz had a difficult relationship with the royal society. He started off as a
 During the controversy between Newton and Leibniz, the Royal Society sided with Newton. Leibnis made an appeal to the Royal Society for a fair hearing over the controversy surrounding the invention of differential calculus. During this time, Newton was the president of society, so the hearing was very biased. Newton formed a committee of supporters from the society to review and hear the case. These supporters sided with Newton and accused Leibniz of plagiarism. After the case was settled, the Royal Society wrote a report to settle the matter between the two. The report said that Newton's work on calculus was done before Leibniz, and it should be recognized as the original discovery. Leibniz responded to this report by saying that Newton and his followers stole his own calculations and made errors in their application.
 
 ![Screen Shot 2023-10-05 at 12 12 48 AM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/37391837-390e-40f1-a3e2-e08d2982ed34)
+
+## Works Cited
+
+Society, R. (2015). History of the Royal Society | Royal Society. Royalsociety.org. https://royalsociety.org/about-us/history/
+‌
