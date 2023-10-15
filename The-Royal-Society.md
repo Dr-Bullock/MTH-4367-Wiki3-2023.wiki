@@ -1,6 +1,6 @@
 # **The Royal Society**
 
-The [Royal Society](https://royalsociety.org/about-us/history/) is an organization of many of the world's most famous scientists (Society, R, 2015). They were founded at Gresham College in London on November 28, 1660. This society was made to bring together the minds of many different scientists to expand the ideas of science. This group wanted to recognize, promote, and support the development and use of science. They focused on advancing human knowledge and a scientific understanding of nature. The motto for this group is [Nulls in verba](https://nav.al/nullius), which means "take nobody's word for it" (naval, 2021, March 5). They believed that they should resist the domination of authority and figure things out on their own using appeals and facts. They have played a huge part in some of the most crucial and scientific discoveries in scientific history. Today, this group is the world's oldest national scientific academy.
+The [Royal Society](https://royalsociety.org/about-us/history/) is an organization of many of the world's most famous scientists (Society, R, 2015). They were founded at Gresham College in London on November 28, 1660. This society was made to bring together the minds of many different scientists to expand the ideas of science. This group wanted to recognize, promote, and support the development and use of science. They focused on advancing human knowledge and a scientific understanding of nature. The motto for this group is [Nulls in verba](https://nav.al/nullius), which means "take nobody's word for it" (naval, 2021, March 5). They believed that they should resist the domination of authority and figure things out on their own using appeals and facts. They have played a huge part in some of the most crucial scientific discoveries in scientific history. Today, this group is the world's oldest national scientific academy.
 
 ![Screen Shot 2023-09-30 at 8 23 49 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/7717c76b-af87-4095-9e12-31dcd97e5108)
 
@@ -19,6 +19,10 @@ Wikipedia Contributors. (2019, May 10)
 
 [Leibniz](https://www.britannica.com/biography/Gottfried-Wilhelm-Leibniz) had a difficult relationship with the royal society (Yvon Belaval, & Look, B. C, 2018). He started off as a young man who wanted to make a mark by leading scientific development during his day. Before he was accepted into society, he said that the Royal Society was the most respected intellectual authority in Europe. With his hard work and dedication and the creation of the calculating machine, he was accepted as a member of the Royal Society in 1673. While he was involved with the society, he published papers on quadratures and his method of differentiation and integration. About 40 years later, when the controversy was happening, the Royal Society sided with Newton. This led to Leibniz not associating himself with society anymore.
 
+![Screen Shot 2023-10-15 at 6 02 03 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/69b02988-495e-46bd-b30b-b4ed55b467bd)
+
+Amiana, D. (2021, December 16)
+
 #  **The controversy**
 
 During the [controversy](https://www.historyofinformation.com/detail.php?id=1726) between Newton and Leibniz, the Royal Society sided with Newton (The Royal Society,n.d). Leibnis made an appeal to the Royal Society for a fair hearing over the controversy surrounding the invention of differential calculus. During this time, Newton was the president of society, so the hearing was very biased. Newton formed a committee of supporters from the society to review and hear the case. These supporters sided with Newton and accused Leibniz of plagiarism. After the case was settled, the Royal Society wrote a report to settle the matter between the two. The report said that Newton's work on calculus was done before Leibniz, and it should be recognized as the original discovery. Leibniz responded to this report by saying that Newton and his followers stole his own calculations and made errors in their application.
@@ -28,6 +32,8 @@ During the [controversy](https://www.historyofinformation.com/detail.php?id=1726
 Nayak, S. (2019, August 21)
 
 ## Works Cited
+
+* Amiana, D. (2021, December 16). The language of calculus - recursion - medium. Medium. https://medium.com/dave-amiana/the-language-of-calculus-part-1-e646876cf078
 
 * History and applications - The Newton–Leibniz controversy. (n.d.). Amsi.org.au. https://amsi.org.au/ESA_Senior_Years/SeniorTopic3/3b/3b_4history_2.html#:~:text=In%201712%20the%20Royal%20Society ‌
 
