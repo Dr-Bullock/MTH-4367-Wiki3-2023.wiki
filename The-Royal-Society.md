@@ -1,4 +1,4 @@
-**The Royal Society**
+## # **The Royal Society**
 
 The [Royal Society](https://royalsociety.org/about-us/history/) is an organization of many of the world's most famous scientists. They were founded at Gresham College in London on November 28, 1660. This society was made to bring together the minds of many different scientists to expand the ideas of science. This group wanted to recognize, promote, and support the development and use of science. They focused on advancing human knowledge and a scientific understanding of nature. The motto for this group is [Nulls in verba](https://nav.al/nullius), which means "take nobody's word for it". They believed that they should resist the domination of authority and figure things out on their own using appeals and facts. They have played a huge part in some of the most crucial and scientific discoveries in scientific history. Today, this group is the world's oldest national scientific academy.
 
