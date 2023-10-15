@@ -8,7 +8,7 @@ Tietz, V. a. P. B. T. (2019, November 28)
 
 #  **Newton's involvement in the Royal Society**
 
-[Isaac Newton](https://www.britannica.com/biography/Isaac-Newton) served as president of the Royal Society from 1703 to 1727 (Westfall, R. S, 2018). The Royal Society published Newton's Principa Mathematica, which laid out in mathematical terms the principles of time, force, and motion that have influenced the development of modern physical science. 
+[Isaac Newton](https://www.britannica.com/biography/Isaac-Newton) served as president of the Royal Society from 1703 to 1727 (Westfall, R. S, 2018). Before Newton was elected as president of the society, the society started to become stagnate. At that time there were very few members and the group lacked leadership. WHen he was elected he got the society back on its feet through his skill and enegery. Once he stepped in The Royal Society published Newton's Principa Mathematica, which laid out in mathematical terms the principles of time, force, and motion that have influenced the development of modern physical science. This was one of his greatest discoverys and one of the things he is known most for. 
 
 ![Screen Shot 2023-10-05 at 5 22 23 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/263031d9-c712-41a6-a53a-49d7fab7d070)
 
@@ -41,7 +41,7 @@ Nayak, S. (2019, August 21)
 
 * Tietz, V. a. P. B. T. (2019, November 28). The Royal Society of London for Improving Natural Knowledge | SCIHI blog. http://scihi.org/royal-society-of-london/
 
-* ‌The Royal Society (n.d.). Record. Search Results. https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Persons&amp;id=NA8450#:~:text=Throughout%20his%20career%2C%20Leibniz%20was 
+* The Royal Society (n.d.). Search results. https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Persons&id=NA8450#:~:text=Throughout%20his%20career%2C%20Leibniz%20was
 
 * The Royal Society Supports Newton in the Dispute with Leibniz over the Invention of the Calculus : History of Information. (n.d.). Www.historyofinformation.com. https://www.historyofinformation.com/detail.php?id=1726 ‌
 
