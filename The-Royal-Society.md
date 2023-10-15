@@ -23,26 +23,22 @@ During the [controversy](https://www.historyofinformation.com/detail.php?id=1726
 
 ## Works Cited
 
+* History and applications - The Newton–Leibniz controversy. (n.d.). Amsi.org.au. https://amsi.org.au/ESA_Senior_Years/SeniorTopic3/3b/3b_4history_2.html#:~:text=In%201712%20the%20Royal%20Society ‌
+
+* naval. (2021, March 5). Nullius in Verba. Naval. https://nav.al/nullius ‌
+
+* Nayak, S. (2019, August 21). Newton vs Leibniz — The War of the Titans. Medium. https://medium.com/@sachinnayak_13589/newton-vs-leibniz-the-war-of-the-titans-6358f869e1e6 ‌
+
+* Newton goes digital | Royal Society. (n.d.). Royalsociety.org. https://royalsociety.org/blog/2018/05/newton-goes-digital/#:~:text=Newton%20served%20as%20President%20of 
+
 * Society, R. (2015). History of the Royal Society | Royal Society. Royalsociety.org. https://royalsociety.org/about-us/history/
 
-* naval. (2021, March 5). Nullius in Verba. Naval. https://nav.al/nullius
-‌
-* Newton goes digital | Royal Society. (n.d.). Royalsociety.org. https://royalsociety.org/blog/2018/05/newton-goes-digital/#:~:text=Newton%20served%20as%20President%20of
-‌
-* History and applications - The Newton–Leibniz controversy. (n.d.). Amsi.org.au. https://amsi.org.au/ESA_Senior_Years/SeniorTopic3/3b/3b_4history_2.html#:~:text=In%201712%20the%20Royal%20Society
-‌
-* Nayak, S. (2019, August 21). Newton vs Leibniz — The War of the Titans. Medium. https://medium.com/@sachinnayak_13589/newton-vs-leibniz-the-war-of-the-titans-6358f869e1e6
-‌
-* Wikipedia Contributors. (2019, May 10). Royal Society. Wikipedia; Wikimedia Foundation. https://en.wikipedia.org/wiki/Royal_Society
-‌
-‌* Isaac Newton’s Principia Mathematica: The Global Treasure Hunt for Lost Copies. (2021, March 24). Caltech Magazine. https://magazine.caltech.edu/post/isaac-newton-principia-mathematica
-‌
-* Westfall, R. S. (2018). Isaac Newton | Biography, Facts, Discoveries, Laws, & Inventions. In Encyclopaedia Britannica. https://www.britannica.com/biography/Isaac-Newton
-‌
-* Yvon Belaval, & Look, B. C. (2018). Gottfried Wilhelm Leibniz | Biography & Facts. In Encyclopædia Britannica. https://www.britannica.com/biography/Gottfried-Wilhelm-Leibniz
-‌
-* The Royal Society Supports Newton in the Dispute with Leibniz over the Invention of the Calculus : History of Information. (n.d.). Www.historyofinformation.com. https://www.historyofinformation.com/detail.php?id=1726
-‌
-* The Royal Society (n.d.). Record. Search Results. https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Persons&amp;id=NA8450#:~:text=Throughout%20his%20career%2C%20Leibniz%20was 
-‌
-‌
+* ‌The Royal Society (n.d.). Record. Search Results. https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Persons&amp;id=NA8450#:~:text=Throughout%20his%20career%2C%20Leibniz%20was 
+
+* The Royal Society Supports Newton in the Dispute with Leibniz over the Invention of the Calculus : History of Information. (n.d.). Www.historyofinformation.com. https://www.historyofinformation.com/detail.php?id=1726 ‌
+
+* Westfall, R. S. (2018). Isaac Newton | Biography, Facts, Discoveries, Laws, & Inventions. In Encyclopaedia Britannica. https://www.britannica.com/biography/Isaac-Newton ‌
+
+* Wikipedia Contributors. (2019, May 10). Royal Society. Wikipedia; Wikimedia Foundation. https://en.wikipedia.org/wiki/Royal_Society ‌ ‌* Isaac Newton’s Principia Mathematica: The Global Treasure Hunt for Lost Copies. (2021, March 24). Caltech Magazine. https://magazine.caltech.edu/post/isaac-newton-principia-mathematica ‌
+
+* Yvon Belaval, & Look, B. C. (2018). Gottfried Wilhelm Leibniz | Biography & Facts. In Encyclopædia Britannica. https://www.britannica.com/biography/Gottfried-Wilhelm-Leibniz ‌
