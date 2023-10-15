@@ -13,7 +13,7 @@ Newton served as president of the Royal Society from 1703 to 1727. The Royal Soc
 
 # **Leibniz's involvement in the Royal Society**
 
-Leibniz had a difficult relationship with the royal society. He started off as a young man who wanted to make a mark by leading scientific development during his day. Before he was accepted into society, he said that the Royal Society was the most respected intellectual authority in Europe. With his hard work and dedication and the creation of the calculating machine, he was accepted as a member of the Royal Society in 1673. About 40 years later, when the controversy was happening, the Royal Society sided with Newton. This led to Leibniz not associating himself with society anymore.
+Leibniz had a difficult relationship with the royal society. He started off as a young man who wanted to make a mark by leading scientific development during his day. Before he was accepted into society, he said that the Royal Society was the most respected intellectual authority in Europe. With his hard work and dedication and the creation of the calculating machine, he was accepted as a member of the Royal Society in 1673. While he was involved with the society, he published papers on quadratures and his method of differentiation and integration. About 40 years later, when the controversy was happening, the Royal Society sided with Newton. This led to Leibniz not associating himself with society anymore.
 
 #  **The controversy**
 
@@ -23,5 +23,18 @@ During the controversy between Newton and Leibniz, the Royal Society sided with 
 
 ## Works Cited
 
-Society, R. (2015). History of the Royal Society | Royal Society. Royalsociety.org. https://royalsociety.org/about-us/history/
+* Society, R. (2015). History of the Royal Society | Royal Society. Royalsociety.org. https://royalsociety.org/about-us/history/
+
+* naval. (2021, March 5). Nullius in Verba. Naval. https://nav.al/nullius
+‌
+* Newton goes digital | Royal Society. (n.d.). Royalsociety.org. https://royalsociety.org/blog/2018/05/newton-goes-digital/#:~:text=Newton%20served%20as%20President%20of
+‌
+* Search Results. (n.d.). Catalogues.royalsociety.org. Retrieved October 15, 2023, from https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Persons&id=NA8450#:~:text=Throughout%20his%20career%2C%20Leibniz%20was
+‌
+* History and applications - The Newton–Leibniz controversy. (n.d.). Amsi.org.au. Retrieved October 15, 2023, from https://amsi.org.au/ESA_Senior_Years/SeniorTopic3/3b/3b_4history_2.html#:~:text=In%201712%20the%20Royal%20Society
+‌
+* Nayak, S. (2019, August 21). Newton vs Leibniz — The War of the Titans. Medium. https://medium.com/@sachinnayak_13589/newton-vs-leibniz-the-war-of-the-titans-6358f869e1e6
+‌
+* Wikipedia Contributors. (2019, May 10). Royal Society. Wikipedia; Wikimedia Foundation. https://en.wikipedia.org/wiki/Royal_Society
+‌
 ‌
