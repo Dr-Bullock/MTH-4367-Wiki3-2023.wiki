@@ -4,11 +4,15 @@ The [Royal Society](https://royalsociety.org/about-us/history/) is an organizati
 
 ![Screen Shot 2023-09-30 at 8 23 49 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/7717c76b-af87-4095-9e12-31dcd97e5108)
 
+Tietz, V. a. P. B. T. (2019, November 28)
+
 #  **Newton's involvement in the Royal Society**
 
 [Isaac Newton](https://www.britannica.com/biography/Isaac-Newton) served as president of the Royal Society from 1703 to 1727 (Westfall, R. S, 2018). The Royal Society published Newton's Principa Mathematica, which laid out in mathematical terms the principles of time, force, and motion that have influenced the development of modern physical science. 
 
 ![Screen Shot 2023-10-05 at 5 22 23 PM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/263031d9-c712-41a6-a53a-49d7fab7d070)
+
+Wikipedia Contributors. (2019, May 10)
 
 
 # **Leibniz's involvement in the Royal Society**
@@ -21,6 +25,8 @@ During the [controversy](https://www.historyofinformation.com/detail.php?id=1726
 
 ![Screen Shot 2023-10-05 at 12 12 48 AM](https://github.com/Dr-Bullock/MTH-4367-Wiki3-2023/assets/145874904/37391837-390e-40f1-a3e2-e08d2982ed34)
 
+Nayak, S. (2019, August 21)
+
 ## Works Cited
 
 * History and applications - The Newton–Leibniz controversy. (n.d.). Amsi.org.au. https://amsi.org.au/ESA_Senior_Years/SeniorTopic3/3b/3b_4history_2.html#:~:text=In%201712%20the%20Royal%20Society ‌
@@ -32,6 +38,8 @@ During the [controversy](https://www.historyofinformation.com/detail.php?id=1726
 * Newton goes digital | Royal Society. (n.d.). Royalsociety.org. https://royalsociety.org/blog/2018/05/newton-goes-digital/#:~:text=Newton%20served%20as%20President%20of 
 
 * Society, R. (2015). History of the Royal Society | Royal Society. Royalsociety.org. https://royalsociety.org/about-us/history/
+
+* Tietz, V. a. P. B. T. (2019, November 28). The Royal Society of London for Improving Natural Knowledge | SCIHI blog. http://scihi.org/royal-society-of-london/
 
 * ‌The Royal Society (n.d.). Record. Search Results. https://catalogues.royalsociety.org/CalmView/Record.aspx?src=CalmView.Persons&amp;id=NA8450#:~:text=Throughout%20his%20career%2C%20Leibniz%20was 
 
