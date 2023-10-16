@@ -26,8 +26,6 @@ Isaac Newton (1662) wrote in a [notebook](https://www.newtonproject.ox.ac.uk/vie
 
 Now some of these could be little, small incidents (oh no he ate an apple the horror!), and I guess by writing these down he acknowledges his wrongs, although it is hard to gloss over some heavy hitting actions like threatening to burn your parents' house and striking many people.
 
-In the middle of 1693, he had slept for a whole five days, and when he woke up, instead of thinking he should see a doctor like a normal person, he claimed that his good pals Locke and Pepys were conspiring against him. 
-
 # Method of Fluxions
 ![image](https://github.com/AndrewGibson01/EvoMathProjectGroup3/assets/85027681/e52e0491-4b92-4a27-86f2-b91180d7702c)
 Newton, I. (1736, p. 16). The method of Fluxions.
